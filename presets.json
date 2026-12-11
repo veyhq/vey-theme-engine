@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "defaultPreset": "vey-obsidian",
+  "rules": {
+    "minContrastText": 4.5,
+    "minContrastMuted": 3.0,
+    "radiusCardRange": [0, 28],
+    "radiusControlRange": [0, 20],
+    "sidebarWidthRange": [200, 360],
+    "contentMaxWidthRange": [520, 1440],
+    "blurPxRange": [0, 40],
+    "glowStrengthRange": [0, 1],
+    "glassOpacityRange": [0.55, 1],
+    "motionScaleRange": [0, 1.5],
+    "grainOpacityRange": [0, 0.08]
+  },
+  "presets": [
+    {
+      "id": "vey-obsidian",
+      "name": "Vey Native Blue",
+      "mode": "dark",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#0a0a0a",
+        "surfaceElevated": "#111111",
+        "surfaceOverlay": "#1b1b1b",
+        "primaryContainer": "#0d1b2a",
+        "text": "#f5f5f5",
+        "muted": "#bdbdbd",
+        "accent": "#3b82f6",
+        "accentHover": "#75b4ff",
+        "accentText": "#000000",
+        "border": "rgba(255, 255, 255, 0.08)",
+        "danger": "#f87171",
+        "success": "#34d399"
+      },
+      "layout": {
+        "sidebarPosition": "left",
+        "sidebarWidth": 240,
+        "playerBarPosition": "bottom",
+        "contentMaxWidth": 1160,
+        "density": "comfortable",
+        "artStyle": "ambient"
+      },
+      "radius": {
+        "card": 22,
+        "control": 12
+      },
+      "effects": {
+        "blurPx": 18,
+        "glowStrength": 0.36,
+        "glassOpacity": 0.94,
+        "motionScale": 1.0,
+        "grainOpacity": 0.01,
+        "ambientBackdrop": true
+      }
+    },
+    {
+      "id": "vey-stage-sage",
+      "name": "Vey Stage Sage",
+      "mode": "dark",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#10140f",
+        "surfaceElevated": "#181e16",
+        "surfaceOverlay": "#222a1f",
+        "primaryContainer": "#344225",
+        "text": "#f5f5f5",
+        "muted": "#bdbdbd",
+        "accent": "#b5d08a",
+        "accentHover": "#cbe2a6",
+        "accentText": "#0b1206",
+        "border": "rgba(255, 255, 255, 0.08)",
+        "danger": "#f87171",
+        "success": "#34d399"
+      },
+      "layout": {
+        "sidebarPosition": "left",
+        "sidebarWidth": 240,
+        "playerBarPosition": "bottom",
+        "contentMaxWidth": 1160,
+        "density": "comfortable",
+        "artStyle": "ambient"
+      },
+      "radius": {
+        "card": 22,
+        "control": 12
+      },
+      "effects": {
+        "blurPx": 18,
+        "glowStrength": 0.42,
+        "glassOpacity": 0.94,
+        "motionScale": 1.0,
+        "grainOpacity": 0.01,
+        "ambientBackdrop": true
+      }
+    },
+    {
+      "id": "vey-frost",
+      "name": "Vey Frost",
+      "mode": "light",
+      "colors": {
+        "bg": "#f5f6fa",
+        "surface": "#ffffff",
+        "surfaceElevated": "#eef0f6",
+        "surfaceOverlay": "#e4e7f0",
+        "primaryContainer": "#dfe7ff",
+        "text": "#12131a",
+        "muted": "#585b6b",
+        "accent": "#2563eb",
+        "accentHover": "#1d4ed8",
+        "accentText": "#ffffff",
+        "border": "rgba(18, 19, 26, 0.10)",
+        "danger": "#e03e52",
+        "success": "#17a86b"
+      },
+      "layout": {
+        "sidebarPosition": "left",
+        "sidebarWidth": 240,
+        "playerBarPosition": "floating",
+        "contentMaxWidth": 1160,
+        "density": "comfortable",
+        "artStyle": "cover"
+      },
+      "radius": {
+        "card": 22,
+        "control": 12
+      },
+      "effects": {
+        "blurPx": 14,
+        "glowStrength": 0.2,
+        "glassOpacity": 0.94,
+        "motionScale": 1.0,
+        "grainOpacity": 0.0,
+        "ambientBackdrop": true
+      }
+    },
+    {
+      "id": "vey-minimal-mono",
+      "name": "Vey Minimal Mono",
+      "mode": "dark",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#0a0a0a",
+        "surfaceElevated": "#111111",
+        "surfaceOverlay": "#1b1b1b",
+        "primaryContainer": "#262626",
+        "text": "#f5f5f5",
+        "muted": "#999999",
+        "accent": "#f5f5f5",
+        "accentHover": "#ffffff",
+        "accentText": "#000000",
+        "border": "rgba(255, 255, 255, 0.10)",
+        "danger": "#f87171",
+        "success": "#34d399"
+      },
+      "layout": {
+        "sidebarPosition": "left",
+        "sidebarWidth": 224,
+        "playerBarPosition": "bottom",
+        "contentMaxWidth": 1080,
+        "density": "compact",
+        "artStyle": "minimal"
+      },
+      "radius": {
+        "card": 16,
+        "control": 8
+      },
+      "effects": {
+        "blurPx": 0,
+        "glowStrength": 0.0,
+        "glassOpacity": 1.0,
+        "motionScale": 0.6,
+        "grainOpacity": 0.0,
+        "ambientBackdrop": false
+      }
+    }
+  ]
+}
