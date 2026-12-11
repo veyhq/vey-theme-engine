@@ -14,3 +14,17 @@ jobs:
           node-version: "22"
       - run: node --check theme-engine.js
       - run: node -e "JSON.parse(require('fs').readFileSync('presets.json','utf8'))"
+  sync-to-github:
+    needs: [validate]
+    if: github.server_url != 'https://github.com' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Push verified main to GitHub
+        env:
+          GITHUB_PUSH_TOKEN: ${{ secrets.GITHUB_PUSH_TOKEN }}
+        run: |
+          test -n "$GITHUB_PUSH_TOKEN" || { echo "Missing secrets.GITHUB_PUSH_TOKEN in Forgejo/Gitea"; exit 1; }
+          git push "https://x-access-token:${GITHUB_PUSH_TOKEN}@github.com/veyhq/vey-theme-engine.git" HEAD:refs/heads/main
