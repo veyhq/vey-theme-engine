@@ -1,0 +1,88 @@
+# fimat: vey-theme 1
+# Власний файл теми Vey (*.sun). Редагуйте значення і застосовуйте кнопкою
+# «Застосувати» в діалозі «Вигляд слів / Теми плеєра».
+# Секції: [meta], [app], [player], [lyrics], [timing].
+# Коментарі — рядки, що починаються з #, або текст після # у кінці рядка.
+
+[meta]
+name = Cobalt Night
+author = Vey
+mode = dark
+
+[app]
+# Кольори застосунку: фон, поверхні, текст, акцент.
+bg = #000000
+surface = #0a0a0a
+surface-elevated = #111111
+surface-overlay = #1b1b1b
+primary-container = #0d1b2a
+text = #f5f5f5
+muted = #bdbdbd
+accent = #3b82f6
+accent-hover = #75b4ff
+accent-text = #000000
+border = rgba(255,255,255,0.08)
+danger = #f87171
+success = #34d399
+# Лейаут і форми (числа клампляться до DESIGN-RULES).
+sidebar-width = 240px
+sidebar-position = left
+player-bar = bottom
+content-max-width = 1160px
+density = comfortable
+radius-card = 22px
+radius-control = 12px
+# Ефекти.
+blur = 18px
+glow = 0.36
+glass-opacity = 0.94
+motion = 1.0
+grain = 0.01
+ambient = true
+
+[player]
+# Цілий плеєр: кольори сцени, форми обкладинки й контролів, шрифт плеєра.
+accent = #93b4ff
+background = #0c1220
+surface = #182137
+corner = 16px
+artwork-corner = 16px
+control-corner = 12px
+artwork-share = 0.45
+ambient-strength = 0.6
+motion-ms = 700ms
+family = Roboto
+
+[lyrics]
+# Текст і ефекти лірики.
+active-color = #dce7ff
+inactive-color = #92a5c480
+font-family = Roboto
+font-size = 48px
+font-weight = 700
+glow-color = #80a8ff40
+glow-radius = 6px
+animate-glow = true
+animate-swipe = true
+animate-letter-wave = false
+animate-word-wobble = true
+wobble-strength = 0.3
+inactive-blur = 2px
+line-height = 1.45
+active-scale = 1.02
+scale = 0.94
+
+[timing]
+# Таймінг скролу лірики. Відсутні ключі лишають значення движка незмінними.
+target-ratio = 0.37
+early-scroll-s = 0.54
+ending-threshold-s = 0.5
+long-word-ms = 1500ms
+disable-richsync = false
+reduced-motion = false
+passive-scroll = false
+passive-seconds = 3.5
+scroll-duration = 750ms
+richsync-offset = 0ms
+line-offset = 0ms
+scroll-offset = 0ms
